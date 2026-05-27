@@ -1,0 +1,7 @@
+## Analytics Features
+
+- Score difference calculation using diff()
+- Percentage change tracking
+- Performance categorization
+- Gender-wise score aggregation
+- Batch processing for large datasets
